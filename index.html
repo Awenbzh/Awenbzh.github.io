@@ -226,6 +226,7 @@
       box-shadow: var(--shadow);
       border: 1px solid rgba(197,47,106,.12);
     }
+    .kalon-launch-actions { display:flex; flex-wrap:wrap; gap:10px; }
     .kalon-launch-text { display:flex; align-items:center; gap:18px; }
     .kalon-launch-logo { width:82px; height:82px; object-fit:contain; flex-shrink:0; }
     .kalon-launch-card h2 { margin:0 0 4px; color:var(--navy); font-size:clamp(1.35rem,3vw,1.9rem); }
@@ -621,20 +622,22 @@
       </div>
     </section>
 
-    <div class="kalon-launch" aria-label="Préinscription Breizh Kalon">
+    <div class="kalon-launch" aria-label="Disponibilité de Breizh Kalon">
       <div class="container">
         <div class="kalon-launch-card">
           <div class="kalon-launch-text">
             <img class="kalon-launch-logo" src="logo-breizh-kalon.png" alt="Logo Breizh Kalon">
             <div>
-              <h2>❤️ Breizh Kalon arrive prochainement !</h2>
+              <h2>❤️ Breizh Kalon est disponible sur Android !</h2>
               <p>
-                Les préinscriptions sont ouvertes. Rejoignez les premiers et soyez prévenu(e) dès l’ouverture.<br>
-                📱 Disponible prochainement sur Google Play et l’App Store.
+                Sur iPhone, inscrivez-vous pour être prévenu(e) de la sortie sur l’App Store.
               </p>
             </div>
           </div>
-          <a class="btn btn-kalon" href="./breizh-kalon.html">❤️ Je me préinscris</a>
+          <div class="kalon-launch-actions">
+            <a class="btn btn-kalon" href="https://play.google.com/store/apps/details?id=bzh.awenhafredrigstudio.breizh_kalon">Télécharger sur Google Play</a>
+            <a class="btn btn-blue" href="./breizh-kalon.html">Me prévenir pour l’iPhone</a>
+          </div>
         </div>
       </div>
     </div>
@@ -763,7 +766,7 @@
               alt="Logo Breizh Kalon"
             >
 
-            <span class="status">Prochainement</span>
+            <span class="status">Disponible sur Android</span>
 
             <h3>❤️ Breizh Kalon</h3>
 
@@ -774,15 +777,18 @@
             </p>
 
             <p style="font-weight:800; color:#0b3554; margin-top:14px; margin-bottom:0;">
-              📱 Bientôt disponible sur Google Play et l’App Store.
+              📱 Sur iPhone, la liste d’attente est ouverte.
             </p>
 
             <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:20px;">
               <a class="btn btn-blue" href="./decouvrir-breizh-kalon.html">
                 Découvrir Breizh Kalon
               </a>
+              <a class="btn btn-blue" href="https://play.google.com/store/apps/details?id=bzh.awenhafredrigstudio.breizh_kalon">
+                Télécharger sur Google Play
+              </a>
               <a class="btn btn-blue" href="./breizh-kalon.html">
-                ❤️ Je me préinscris
+                Me prévenir pour l’iPhone
               </a>
             </div>
           </article>
