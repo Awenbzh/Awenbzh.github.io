@@ -297,7 +297,7 @@
     "image_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Caracois_sobre_fiuncho._Praia_de_Carragueiros%2C_Boiro.jpg/500px-Caracois_sobre_fiuncho._Praia_de_Carragueiros%2C_Boiro.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "image_asset": "",
     "photo_author": "Luis Miguel Bugallo Sánchez",
-    "photo_license": " Creative Commons Attribution 3.0 Unported",
+    "photo_license": "Creative Commons Attribution 3.0 Unported",
     "photo_credit": "CC BY 3.0",
     "photo_source_label": "wikipedia",
     "photo_source_url": "",
@@ -347,6 +347,47 @@
     "avoid_actions": [
       "Ne courez pas vers eux pour les faire s'envoler et empêchez les chiens de poursuivre les groupes présents sur l'estran.",
       "Évitez de traverser un groupe au repos : s'ils s'envolent systématiquement à l'approche des promeneurs, ils dépensent inutilement de l'énergie."
+    ]
+  },
+  {
+    "id": "bernache-cravant",
+    "category": "faune_flore",
+    "title": "Bernache cravant",
+    "scientific_name": "Branta bernicla",
+    "summary": "Petite oie sauvage migratrice, la bernache cravant rejoint le littoral breton à l’automne pour y passer l’hiver. Originaire des régions arctiques, elle fréquente les baies, les estuaires et les vasières, où elle se nourrit principalement de zostères, d’algues et de plantes marines. Très sociable, elle est souvent observée en groupes.",
+    "presence": "Principalement d’octobre à mars, dans les baies, les estuaires et les vasières du littoral breton.",
+    "danger_level": "faible",
+    "danger_label": "Inoffensive – observer à distance et ne pas déranger les groupes.",
+    "image_remote": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Branta_bernicla-DunLaoghaire-Ireland-2010.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "image_asset": "",
+    "photo_author": "Chgans",
+    "photo_license": "CC BY-SA 3.0",
+    "photo_credit": "Chgans / Wikimedia Commons – CC BY-SA 3.0",
+    "photo_source_label": "Wikimedia Commons",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Branta_bernicla-DunLaoghaire-Ireland-2010.jpeg?utm_source=chatgpt.com",
+    "elouan_tip": "Sors tes jumelles à marée basse ! La bernache cravant vient de très loin, parfois de Sibérie, pour passer l’hiver en Bretagne. Elle a parcouru des milliers de kilomètres pour profiter de nos herbiers marins. Et dire que moi, je trouve déjà la traversée d’une flaque épuisante !",
+    "warning": "La bernache cravant est une espèce protégée. Les dérangements répétés pendant l’hiver peuvent compromettre ses réserves d’énergie, indispensables à sa migration printanière. Respectez les zones de tranquillité et gardez vos distances.",
+    "recognition": [
+      "Petite oie sauvage mesurant environ 55 à 65 cm.",
+      "Tête, cou, bec et pattes noirs.",
+      "Petites marques blanches sur les côtés du cou chez les adultes.",
+      "Plumage gris-brun et dessous de la queue blanc.",
+      "Souvent observée en groupes sur les vasières ou à la surface de l’eau.",
+      "Cri rauque et guttural caractéristique."
+    ],
+    "good_actions": [
+      "Observer les oiseaux à distance avec des jumelles.",
+      "Privilégier les observations à marée basse.",
+      "Tenir son chien en laisse à proximité des oiseaux.",
+      "Respecter les zones de tranquillité et les espaces protégés.",
+      "Préserver les herbiers marins et les prés salés."
+    ],
+    "avoid_actions": [
+      "S’approcher des groupes jusqu’à provoquer leur envol.",
+      "Nourrir les bernaches avec du pain ou d’autres aliments.",
+      "Laisser son chien poursuivre les oiseaux.",
+      "Survoler les rassemblements avec un drone.",
+      "Piétiner les herbiers de zostères."
     ]
   }
 ]
